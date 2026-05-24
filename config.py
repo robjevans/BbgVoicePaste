@@ -23,16 +23,9 @@ WHISPER_LANGUAGE = "en"
 # Domain context passed to Whisper to improve trading-desk transcription.
 # Keep this as examples and vocabulary, not formatting instructions.
 WHISPER_INITIAL_PROMPT = (
-    "Bloomberg trading desk voice dictation for CIBC Government Solutions Group, GSG. "
-    "This is a derivatives trading desk for the government finance team. "
-    "Common products and topics include derivatives, swaps, interest rate swaps, cross-currency swaps, "
-    "cross currency basis, OIS, FVA, CVA, XVA, CSA, valuation, Sovereigns, Supranationals, Agencies, SSA. "
-    "Currencies are used frequently: CAD, USD, GBP, CHF, EUR, JPY, AUD, NZD. "
-    "Beeps means bps. "
+    "Trading desk voice dictation. "
     "Common trading words and phrases include bid, offer, done, can do, fill or kill, cover, price, spread, yield, coupon, "
-    "basis points, bps, Treasury, curve, new issue, axe, axes, inquiry, order, fill, allocation, "
-    "origination, syndication, "
-    "mm, %, par, premium, discount. "
+    "basis points, bps, curve, new issue, axe, axes, inquiry, order, fill, allocation, mm, %, par, premium, discount. "
     "Use mm for million and % for percent. "
     "Examples: We'll offer 97.593. Our bid is 92.3. Offer is 2.7 bps. Fill or kill. We can do 25mm. Done at 5.125%. "
     "Please check the bid. Tell me what your offer is."
